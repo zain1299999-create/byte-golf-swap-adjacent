@@ -1,5 +1,5 @@
 import fs from "fs";
-const name = fs.readdirSync("/input")[0];
-const text = fs.readFileSync("/input/" + name, "utf8");
+const fileName = fs.readdirSync("/input")[0];
+const text = fs.readFileSync("/input/" + fileName, "utf8");
 const result = text.replace(/([^\n])([^\n])/gu, "$2$1");
-fs.writeFileSync("/output/" + name.replace(".in", ".out"), result);
+fs.writeFileSync("/output/" + fileName.replace(".in", ".out"), result);
