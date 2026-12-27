@@ -1,5 +1,3 @@
-import fs from "fs";
-const fileName = fs.readdirSync("/input")[0];
-const text = fs.readFileSync("/input/" + fileName, "utf8");
-const result = text.replace(/([^\n])([^\n])/gu, "$2$1");
-fs.writeFileSync("/output/" + fileName.replace(".in", ".out"), result);
+import fs from"fs"
+let n=fs.readdirSync("/input")[0]
+fs.writeFileSync("/output/"+n.slice(0,-2)+"out",fs.readFileSync("/input/"+n,"utf8").replace(/([^\n])([^\n])/gu,"$2$1"))
